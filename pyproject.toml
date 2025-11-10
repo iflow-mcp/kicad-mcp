@@ -3,7 +3,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [project]
-name = "kicad-mcp"
+name = "iflow-mcp_kicad-mcp"
 version = "0.1.0"
 description = "Model Context Protocol (MCP) server for KiCad electronic design automation (EDA) files"
 readme = "README.md"
@@ -223,6 +223,9 @@ skips = ["B101", "B601", "B404", "B603", "B110", "B112"]  # Skip low-severity su
 
 [tool.bandit.assert_used]
 skips = ["*_test.py", "*/test_*.py"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["kicad_mcp"]
 
 [tool.setuptools.packages.find]
 where = ["."]
